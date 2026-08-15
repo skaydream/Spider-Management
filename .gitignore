@@ -1,0 +1,31 @@
+# Superpowers tooling state
+.superpowers/
+
+# Virtual environments
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+
+# Secrets / env
+.env
+*.local
+
+# Logs
+*.log
+
+# Generated artifacts
+artifacts/*
+!artifacts/.gitkeep
+
+# IDE / editor
+.vscode/
+.idea/
+
